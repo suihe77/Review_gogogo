@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "savedAt": 0,
+  "questions": [
+    {
+      "id": "s0000001",
+      "subject": "医学心理学",
+      "type": "single",
+      "stem": "医学模式是",
+      "options": ["某一时期各种医学思想的集中反映", "某一时期各种医学学派的集中反映", "对医学各门类的总称", "对医学知识和技术的总称"],
+      "answer": "A",
+      "analysis": "医学模式又叫医学观，是一定时期内医学的主导思想，是人们考虑和研究医学问题时所遵循的总的原则和总的出发点。",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 单选"
+    },
+    {
+      "id": "s0000002",
+      "subject": "医学心理学",
+      "type": "multi",
+      "stem": "关于医学心理学，下列叙述正确的有",
+      "options": ["是一门交叉学科", "是心理学的一个重要分支", "只研究异常心理", "也是医学的一个重要分支"],
+      "answer": "ABD",
+      "analysis": "医学心理学是医学与心理学结合的交叉、边缘学科，是医学和心理学的重要分支；它不只研究异常心理。",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 多选"
+    },
+    {
+      "id": "s0000003",
+      "subject": "医学心理学",
+      "type": "judge",
+      "stem": "医学心理学只研究异常心理活动。",
+      "options": ["正确", "错误"],
+      "answer": "B",
+      "analysis": "医学心理学研究心理因素在疾病发生、发展、变化中的作用规律，也研究健康心理与预防。",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 判断"
+    },
+    {
+      "id": "s0000004",
+      "subject": "医学心理学",
+      "type": "short",
+      "stem": "名词解释：应激",
+      "answer": "应激是个体对环境威胁或挑战的一种适应过程。适度的应激有利于提高机体的警觉水平，反应过于强烈或持久则可能损害心身健康。",
+      "analysis": "",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 名词解释"
+    },
+    {
+      "id": "s0000005",
+      "subject": "健康评估",
+      "type": "single",
+      "stem": "下列哪种热型体温常持续在 39℃ 以上、24 小时波动超过 2℃ 但最低仍高于正常？",
+      "options": ["稽留热", "弛张热", "间歇热", "不规则热"],
+      "answer": "B",
+      "analysis": "弛张热常见于败血症、风湿热、重症肺结核、化脓性炎症。",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 单选"
+    },
+    {
+      "id": "s0000006",
+      "subject": "健康评估",
+      "type": "fill",
+      "stem": "正常成人腋窝温度范围约为 ____ ℃。",
+      "answer": "36～37",
+      "analysis": "",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 填空"
+    },
+    {
+      "id": "s0000007",
+      "subject": "健康评估",
+      "type": "short",
+      "stem": "简述发热的病因及最常见的原因",
+      "answer": "发热病因分为感染性发热与非感染性发热两大类。感染性发热由各种病原体（细菌、病毒、真菌、支原体、寄生虫等）感染引起，是发热最常见的原因；非感染性发热包括无菌性坏死物质吸收、抗原-抗体反应、内分泌与代谢障碍、皮肤散热减少、体温调节中枢功能失常、自主神经功能紊乱等。",
+      "analysis": "",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 简答"
+    },
+    {
+      "id": "s0000008",
+      "subject": "健康评估",
+      "type": "single",
+      "stem": "血液中胆红素浓度升高但肉眼未见黄染，称为",
+      "options": ["显性黄疸", "隐性黄疸", "溶血性黄疸", "胆汁淤积性黄疸"],
+      "answer": "B",
+      "analysis": "隐性黄疸指血清总胆红素升高但尚未超过 34.2 μmol/L，皮肤、巩膜等肉眼观察无黄染。",
+      "status": "ok",
+      "source": "sample",
+      "chapter": "示例 · 单选"
+    }
+  ],
+  "wrong": {},
+  "edits": {},
+  "extraSubjects": [],
+  "session": null,
+  "stats": { "attempts": 0, "correct": 0, "rounds": [] },
+  "settings": {
+    "mode": "random", "count": 0, "autoRemove": false, "autoRemoveN": 2,
+    "api": { "enabled": false, "endpoint": "https://api.openai.com/v1/chat/completions", "model": "gpt-4o-mini", "key": "", "temperature": 0.2, "timeout": 20000, "proxy": "" }
+  },
+  "apiStats": { "calls": 0, "tokens": 0 },
+  "lastReport": ""
+}

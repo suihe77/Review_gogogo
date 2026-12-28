@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>复习系统 · 本地题库与错题复习</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">复</div>
+    <div>
+      <div class="brand-title">复习系统</div>
+      <div class="brand-sub">本地题库 · 答题 · 错题</div>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="home">首页</button>
+    <button class="tab" data-tab="library">题库管理</button>
+    <button class="tab" data-tab="review">复习答题</button>
+  </nav>
+</header>
+<main id="main">
+  <section id="panel-home" class="panel">
+    <div id="homeRoot"></div>
+  </section>
+  <section id="panel-library" class="panel" hidden>
+    <div id="libraryMain"></div>
+    <div id="subjectDetail" hidden></div>
+  </section>
+  <section id="panel-review" class="panel" hidden>
+    <div id="reviewRoot"></div>
+  </section>
+</main>
+<div id="modalRoot"></div>
+<div id="toast" class="toast" hidden></div>
+<div id="fileInputs" hidden>
+  <input type="file" id="bankFile" multiple>
+  <input type="file" id="backupFile" accept=".json">
+</div>
+<script id="seedData" type="application/json">/*__SEED__*/</script>
+<script>/*__PARSERS__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>
